@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 56" role="img" aria-label="Picked a product line that sold 4 million rubles in eight months. Reached out to 50+ car-service owners. Now at Bocconi, building small tools for operations teams.">
+<g font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#24292F">
+<g opacity="0"><animate attributeName="opacity" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.0100;0.0200;0.2200;0.2450;1" values="0;0;1;1;0;0"/>
+<clipPath id="c0"><rect x="2" y="0" height="56" width="0"><animate attributeName="width" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.0100;0.1000;1" values="0;0;722.3;722.3"/></rect></clipPath>
+<text x="2" y="37" textLength="718.3" clip-path="url(#c0)">Picked a product line that sold 4 million rubles in eight months.</text>
+<rect y="14" width="2" height="30" fill="#8C959F"><animate attributeName="x" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.0100;0.1000;1" values="4;4;725.3;725.3"/></rect></g><g opacity="0"><animate attributeName="opacity" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.2600;0.2700;0.4700;0.4950;1" values="0;0;1;1;0;0"/>
+<clipPath id="c1"><rect x="2" y="0" height="56" width="0"><animate attributeName="width" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.2600;0.3500;1" values="0;0;747.6;747.6"/></rect></clipPath>
+<text x="2" y="37" textLength="743.6" clip-path="url(#c1)">Reached out to 50+ car-service owners before building anything.</text>
+<rect y="14" width="2" height="30" fill="#8C959F"><animate attributeName="x" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.2600;0.3500;1" values="4;4;750.6;750.6"/></rect></g><g opacity="0"><animate attributeName="opacity" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.5100;0.5200;0.7200;0.7450;1" values="0;0;1;1;0;0"/>
+<clipPath id="c2"><rect x="2" y="0" height="56" width="0"><animate attributeName="width" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.5100;0.6000;1" values="0;0;807.6;807.6"/></rect></clipPath>
+<text x="2" y="37" textLength="803.6" clip-path="url(#c2)">Sent one customer request to every supplier at once, then negotiated.</text>
+<rect y="14" width="2" height="30" fill="#8C959F"><animate attributeName="x" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.5100;0.6000;1" values="4;4;810.6;810.6"/></rect></g><g opacity="0"><animate attributeName="opacity" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.7600;0.7700;0.9700;0.9950;1" values="0;0;1;1;0;0"/>
+<clipPath id="c3"><rect x="2" y="0" height="56" width="0"><animate attributeName="width" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.7600;0.8500;1" values="0;0;670.2;670.2"/></rect></clipPath>
+<text x="2" y="37" textLength="666.2" clip-path="url(#c3)">Now at Bocconi, building small tools for operations teams.</text>
+<rect y="14" width="2" height="30" fill="#8C959F"><animate attributeName="x" dur="20.0s" repeatCount="indefinite" keyTimes="0;0.7600;0.8500;1" values="4;4;673.2;673.2"/></rect></g>
+</g></svg>
