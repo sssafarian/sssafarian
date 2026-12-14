@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Which of 40 startups get a first meeting? 8 of 40 recommended.">
-<defs><radialGradient id="g" cx="100%" cy="0%" r="80%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".3"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="1" width="578" height="248" rx="18" fill="#0D1017" stroke="#2A2F3A" stroke-width="2"/><rect x="1" y="1" width="578" height="248" rx="18" fill="url(#g)"/>
-<rect x="32" y="34" width="6" height="16" rx="3" fill="#22D3EE"/><text x="48" y="48" font-size="14" font-weight="700" letter-spacing="2.5" fill="#22D3EE">VENTURE SCREENING</text>
-<text font-size="29" font-weight="700" fill="#F2F4F8"><tspan x="32" y="92">Which of 40 startups</tspan><tspan x="32" y="128">get a first meeting?</tspan></text>
-<text x="32" y="172" font-size="21" font-weight="700" fill="#22D3EE">8 of 40 recommended</text>
-<text x="32" y="198" font-size="15" fill="#9AA3B2">One line of the mandate flips a borderline deal.</text>
-<text x="32" y="228" font-size="13" fill="#6B7383" letter-spacing=".5">Python · scoring rules · memo</text><text x="548" y="228" font-size="20" fill="#22D3EE" text-anchor="end">→</text>
-</svg>
